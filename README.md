@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi, I'm Deepanshu Negi 👋
 
-<!--
-**DeepanshuNegi01/DeepanshuNegi01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **M.Tech Student**  
+Indian Institute of Technology Roorkee
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔬 Research Interests
+
+- Power Electronics
+- Electric Vehicle Technology
+- Cybersecurity of Energy Systems
+- Smart Grid
+- Renewable Energy Integration
+- Wide Bandgap Devices
+
+---
+
+## 📚 Current Research
+
+**Cybersecurity of a Unified Multi-Resource Energy Router for Residential Systems**
+
+---
+
+## 🛠 Technical Skills
+
+- MATLAB
+- Simulink
+- Python
+- C++
+- Altium Designer
+- LTspice
+
+---
+
+## 🎯 Current Goals
+
+- Complete M.Tech Thesis
+- Publish IEEE Conference Paper
+- Publish SCI Journal Paper
+- Pursue a Fully Funded PhD in Power Electronics
+
+---
+
+## 📫 Contact
+
+📧 Email: deepanshu_n@ee.iitr.ac.in
+
+LinkedIn *(Coming Soon)*
+
+Google Scholar *(Coming Soon)*
+
+ORCID *(Coming Soon)*
+
+---
